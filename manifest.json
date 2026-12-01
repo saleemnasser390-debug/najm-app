@@ -1,8 +1,8 @@
 {
   "name": "نجم الجملة للهواتف الذكية",
   "short_name": "نجم الجملة",
-  "description": "نظام المحاسبة والمخزون والباركود لمحلات الهواتف الذكية",
-  "start_url": "./",
+  "description": "نظام المحاسبة والمخزون والباركود لمحلات الهواتف",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
@@ -10,7 +10,6 @@
   "theme_color": "#d4af37",
   "dir": "rtl",
   "lang": "ar",
-  "categories": ["business", "productivity", "finance"],
   "icons": [
     {
       "src": "icon-192.png",
@@ -30,6 +29,5 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ],
-  
+  ]
 }
